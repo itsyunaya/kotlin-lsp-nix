@@ -24,17 +24,17 @@ let
     .${system} or (throw "kotlin-lsp does not support ${system}");
   archiveHash =
     {
-      "x86_64-linux" = "sha256-l/exUPLl+pnvaDn5qmwdKmapq8zgSxptW6E3n57l668=";
-      "aarch64-linux" = "sha256-1lghsYIh4rzcxqSC0FZ6wXjD4wR9NJHy/q2fwj5Vu1Y=";
-      "x86_64-darwin" = "sha256-6C3qhKBXWSUS5Ac7OWpIPbr5iEb+AH0n0KTdbYLoKhg=";
-      "aarch64-darwin" = "sha256-B104P7VAHefFfnFZnqFBuD4kLxz3MoBna/dCztUWnH4=";
+      "x86_64-linux" = "sha256-4EB7WL2UYi2tbOuHUssUa5cP2qEu5uqNNNNqGx+f0I0=";
+      "aarch64-linux" = "sha256-J1dT8WnEbFltCcquRIWAd7YlpX4WTd6lJzRBt/14M1M=";
+      "x86_64-darwin" = "sha256-zOeDrA/Flzk8vlC1/JMr5EfOCEFvfhKKuWbVWzv5zF8=";
+      "aarch64-darwin" = "sha256-EikjAIhtnHlrf6ha6/nSCtSIF3d/XiNsKH8KO7CSy54=";
     }
     .${system} or (throw "kotlin-lsp does not support ${system}");
 in
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "kotlin-lsp";
-  version = "271.4960.0";
+  version = "271.6135.0";
   __structuredAttrs = true;
   strictDeps = true;
 
